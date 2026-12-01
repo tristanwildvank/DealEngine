@@ -1,7 +1,7 @@
 {
+  "notes": "Updates heeft een eigen submenu. De updatebron is vast ingesteld op de DealEngine-repository.",
+  "versionCode": 3,
   "applicationId": "nl.dealengine.app",
-  "versionCode": 2,
-  "versionName": "0.2-test",
-  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/DealEngine/main/DealEngine-0.2-test.apk",
-  "notes": "Updatefunctie toegevoegd. Twee DealMakers en instelbaar zoekschema."
+  "versionName": "0.3-test",
+  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/DealEngine/main/DealEngine-0.3-test.apk"
 }
