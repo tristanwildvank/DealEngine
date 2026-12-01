@@ -1,7 +1,7 @@
 {
-  "applicationId": "nl.dealengine.app",
-  "versionName": "0.4-test",
-  "notes": "Updatecontrole vraagt altijd een vers versiebestand op en toont geïnstalleerde en beschikbare versie.",
-  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/DealEngine/main/DealEngine-0.4-test.apk",
-  "versionCode": 4
+  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/DealEngine/main/DealEngine-0.5-test.apk",
+  "versionName": "0.5-test",
+  "notes": "Versie 0.5 om downloaden en bijwerken via de updatefunctie te testen.",
+  "versionCode": 5,
+  "applicationId": "nl.dealengine.app"
 }
