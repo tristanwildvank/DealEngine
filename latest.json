@@ -1,7 +1,7 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/DealEngine/main/DealEngine-0.5-test.apk",
-  "versionName": "0.5-test",
-  "notes": "Versie 0.5 om downloaden en bijwerken via de updatefunctie te testen.",
-  "versionCode": 5,
-  "applicationId": "nl.dealengine.app"
+  "versionCode": 6,
+  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/DealEngine/main/DealEngine-0.6-test.apk",
+  "versionName": "0.6-test",
+  "applicationId": "nl.dealengine.app",
+  "notes": "Nieuwe vormgeving met rustige kaarten, duidelijkere knoppen, compacte tijdvelden en inklapbare instellingen per DealMaker."
 }
